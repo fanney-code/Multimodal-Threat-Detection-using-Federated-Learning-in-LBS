@@ -1,0 +1,27 @@
+# Ignore virtual environment
+venv/
+
+# Ignore datasets
+data/
+
+# Ignore model checkpoints
+models/
+results/
+checkpoints/
+
+# Ignore large ML files
+*.pth
+*.npz
+*.pkl
+*.joblib
+*.csv
+
+# Ignore cache
+__pycache__/
+*.pyc
+
+# Keep source code
+!src/
+!*.py
+!README.md
+!requirements.txt

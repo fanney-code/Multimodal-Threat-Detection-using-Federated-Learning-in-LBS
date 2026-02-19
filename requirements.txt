@@ -1,0 +1,33 @@
+# Core Deep Learning
+torch==2.3.1
+torchvision==0.18.1
+torchaudio==2.3.1
+
+# HuggingFace Transformers for URL classification
+transformers==4.42.4
+datasets==2.20.0
+sentencepiece==0.2.0
+
+# TimesNet (GPS anomaly detection)
+pytorch-lightning==2.2.5
+einops==0.8.0
+
+# FEDformer / IoT anomaly detection
+statsmodels==0.13.5
+
+# Federated Learning (FedOPT, FedAdam, etc.)
+federatedscope @ git+https://github.com/alibaba/FederatedScope.git
+
+# Data Science Utilities (match FederatedScope requirements)
+numpy==1.22.4
+pandas==2.2.2
+scikit-learn==1.0.2
+scipy==1.7.3
+
+# Visualization
+matplotlib==3.9.2
+seaborn==0.13.2
+
+# Others
+tqdm==4.66.5
+pyyaml==6.0.2
